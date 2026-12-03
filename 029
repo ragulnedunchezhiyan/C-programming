@@ -1,0 +1,15 @@
+#include <stdio.h>
+int main() {
+	int num;
+	int *ptr; // Declaration of pointer variable
+ 
+    scanf("%d", &num     ); // Taking input from the user
+ 
+    ptr =  &num    ; // Assigning address of 'num' to 'ptr'
+
+    printf("Value of num: %d\n",   num       );
+
+    printf("Value of num using pointer: %d\n", *ptr     ); // Dereferencing pointer to access value
+
+    return 0;
+}
