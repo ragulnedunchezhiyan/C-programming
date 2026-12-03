@@ -1,0 +1,29 @@
+#include <stdio.h>
+int main() {
+    int n;
+    //printf("Enter the number of elements: ");
+    scanf("%d", &n);
+    int arr[n]; // Declare an array of size n
+    int *ptr;   // Declare a pointer to iterate through the array
+    // Input the elements from the user and store them in the array
+    for (int i = 0; i < n; i++) {
+        scanf("%d", &arr[i]);
+    }
+
+    // Compute the sum of all elements using pointers
+    int sum = 0;
+
+    ptr =  arr;    // Assign the address of the first element to the pointer
+
+    for (int i = 0; i < n; i++) {
+        // Add the value at the address pointed by ptr to the sum
+       sum += *ptr;
+        // Move the pointer to point to the next element
+        ptr++;
+    }
+
+    // Print the sum of all elements
+    printf("%d\n", sum );
+
+    return 0;
+}
