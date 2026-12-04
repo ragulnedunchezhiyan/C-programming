@@ -1,0 +1,13 @@
+#include <stdio.h>
+
+int main() {
+    float cm, inches;
+
+    // Read height in centimeters
+    scanf("%f", &cm);
+     
+    // Conversion (1 inch = 2.54 cm)
+     inches = cm / 2.54;
+    // Display result rounded to 2 decimal places
+    printf("%.2f\n",inches);
+}
