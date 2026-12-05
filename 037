@@ -1,0 +1,20 @@
+#include <stdio.h>
+
+
+void calculateResults(int m1,int m2, int m3, float *average, float *percentage) {
+	int total = m1  + m2 + m3;
+    *average = total / 3.0;
+	*percentage = total / 300.0 * 100;
+    // Calculate average and percentage
+    
+}
+
+int main(){
+	int m1,m2,m3;
+	float average,percentage;
+	// Read input, call function, and display output
+	scanf("%d %d %d", &m1 ,&m2 ,&m3);
+	calculateResults(m1,m2,m3, &average,&percentage);
+	printf("Average: %.2f\n", average);
+	printf("Percentage: %.2f%%\n", percentage);
+}
