@@ -1,0 +1,22 @@
+#include <stdio.h>
+
+int a, b;
+int find_larger(int a,int b){
+	if( a > b)
+	return a;
+		else 
+	return b;
+}
+int find_sum(){
+	return a + b;
+}
+int main()
+{
+    scanf("%d", &a);
+    scanf("%d", &b);
+
+    printf("%d\n", find_larger(a, b));
+    printf("%d\n", find_sum());
+
+    return 0;
+}
