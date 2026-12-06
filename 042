@@ -1,0 +1,18 @@
+#include <stdio.h>
+// Define a structure with bit-fields for date
+struct Date {
+    unsigned int day : 5;
+    unsigned int month : 4;
+    unsigned int year : 16;
+};
+
+int main() {
+    struct Date date;
+    int day, month, year;
+    scanf("%d %d %d", &day, &month, &year);
+    date.day = (unsigned int)day;
+    date.month = (unsigned int)month;
+    date.year = (unsigned int)year;
+    printf("Date: %02d/%02d/%04d\n", (int)date.day, (int)date.month, (int)date.year);
+	return 0;
+}
