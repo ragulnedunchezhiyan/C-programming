@@ -1,0 +1,31 @@
+#include <stdio.h>
+#include <string.h>
+struct Book {
+    int id;
+    char title[100];
+    char author[100];
+    float price;
+};
+void searchBook(struct Book books[], int n, int searchId) {
+for (int i = 0; i < n; i++) {
+        if (books[i].id == searchId) {
+            printf("Book ID: %d\nTitle: %s\nAuthor: %s\nPrice: %.2f\n", books[i].id, books[i].title, books[i].author, books[i].price);
+            return;
+        }
+    }
+    printf("Book not found\n");
+}
+int main() {
+    int n, i, searchId;
+    scanf("%d", &n);
+    struct Book books[n];
+    for (i = 0; i < n; i++) {
+        scanf("%d", &books[i].id);
+        scanf("%s", books[i].title);
+        scanf("%s", books[i].author);
+        scanf("%f", &books[i].price);
+    }
+    scanf("%d", &searchId);
+    searchBook(books, n, searchId);
+    return 0;
+}
