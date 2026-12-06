@@ -1,0 +1,17 @@
+#include <stdio.h>
+#include <string.h>
+struct Student {
+    char name[50];
+    int rollNo;
+    char branch[10];
+};
+int main() {
+    struct Student s;
+    if (fgets(s.name, sizeof(s.name), stdin) == NULL) 
+		return 0;
+    s.name[strcspn(s.name, "\n")] = 0;
+    scanf("%d", &s.rollNo);
+    scanf(" %9[^\n]", s.branch);
+    printf("Name: %s\nRoll Number: %d\nBranch: %s\n", s.name, s.rollNo, s.branch);
+    return 0;
+}
