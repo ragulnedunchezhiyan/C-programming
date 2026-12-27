@@ -1,0 +1,36 @@
+#include <stdio.h>
+#define SQUARE(x) ((x) * (x))
+#define CUBE(x) ((x) * (x) * (x))
+
+int main() {
+    int choice, num;
+
+    printf("1 Find Square\n");
+    printf("2 Find Cube\n");
+    printf("Choice: ");
+
+    scanf("%d", &choice);
+
+    switch (choice) {
+        case 1:
+            scanf("%d", &num);
+
+#ifdef SQUARE
+            printf("%d\n", SQUARE(num));
+#endif
+            break;
+
+        case 2:
+            scanf("%d", &num);
+
+#ifdef CUBE
+            printf("%d\n", CUBE(num));
+#endif
+            break;
+
+        default:
+            printf("Invalid Choice\n");
+    }
+
+    return 0;
+}
