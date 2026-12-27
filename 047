@@ -1,0 +1,27 @@
+#include <stdio.h>
+#include <string.h>
+
+struct Student {
+char name[50];
+    int rollNumber;
+    int marks;
+};
+
+int main() {
+	
+    int n;
+    scanf("%d", &n);
+    struct Student students[n];
+    for (int i = 0; i < n; i++) 
+		scanf("%50s %d %d", students[i].name, &students[i].rollNumber, &students[i].marks);
+    char target[50];
+    scanf("%50s", target);
+    for (int i = 0; i < n; i++) {
+        if (strcmp(students[i].name, target) == 0) {
+            printf("%s %d %d\n", students[i].name, students[i].rollNumber, students[i].marks);
+            return 0;
+        }
+    }
+    printf("Student not found\n");
+ return 0;
+}
