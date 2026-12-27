@@ -1,0 +1,15 @@
+
+#include <stdio.h>
+
+int main() {
+    int num;
+    float f;
+
+    scanf("%d", &num);
+    scanf("%f", &f);
+
+    printf("%.2f\n", num + f);
+    printf("%d\n", (int)f);
+
+    return 0;
+}
