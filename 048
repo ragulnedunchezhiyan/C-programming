@@ -1,0 +1,28 @@
+#include <stdio.h>
+struct Student { char name[50]; int roll_no; float marks; };
+// Function to display student details using pointers
+void display(struct Student *s) {
+    printf("Student Details:\n");
+    printf("Name: %s\n", s->name);
+    printf("Roll Number: %d\n", s->roll_no);
+    printf("Marks: %.2f\n", s->marks);
+}
+
+int main() {
+    struct Student s;
+
+    // Take input from the user
+    printf("Name: ");
+    scanf("%s", s.name);
+
+    printf("Roll number: ");
+    scanf("%d", &s.roll_no);
+
+    printf("Marks: ");
+    scanf("%f", &s.marks);
+
+    // Pass the address of the structure to the function
+    display(&s);
+
+    return 0;
+}
